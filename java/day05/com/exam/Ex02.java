@@ -27,6 +27,7 @@ public class Ex02 {
 			}
 		}
 
+		
 		// 배열에 저장한 값을 출력
 		for (int i = 0; i < arr.length; i++) {
 			for (int j = 0; j < arr[i].length; j++) {

@@ -6,8 +6,6 @@ class Seat {
 	// 필드
 	private String name;
 
-	// 메서드
-
 	// null 이 아니면 isOccupied 는 true
 	public boolean isOccupied() {
 		return name != null;
